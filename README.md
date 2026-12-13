@@ -2,7 +2,7 @@
 
 > Production-grade personal portfolio built with React 18, TypeScript, Tailwind CSS, and Framer Motion. Engineered for performance, accessibility, and clean aesthetics inspired by modern developer platforms.
 
-[![Live Site](https://img.shields.io/badge/Live-Site-3b82f6?style=for-the-badge&logo=google-chrome&logoColor=white)](https://tangellamanoj.dev)
+[![Live Site](https://img.shields.io/badge/Live-Site-3b82f6?style=for-the-badge&logo=google-chrome&logoColor=white)](https://manoj-tangella.pages.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-Tangella--Manoj-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tangella-Manoj)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Manoj--Tangella-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manoj-tangella/)
 

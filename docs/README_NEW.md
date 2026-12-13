@@ -2,8 +2,8 @@
 
 > **Backend Software Engineer** specializing in distributed systems, microservices, and fintech solutions.
 
-[![Tech Stack](https://img.shields.io/badge/Stack-Java%20%7C%20Spring%20Boot%20%7C%20Kafka-blue?style=flat-square)](https://tangellamanoj.dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-success?style=flat-square)](https://tangellamanoj.dev)
+[![Tech Stack](https://img.shields.io/badge/Stack-Java%20%7C%20Spring%20Boot%20%7C%20Kafka-blue?style=flat-square)](https://manoj-tangella.pages.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-success?style=flat-square)](https://manoj-tangella.pages.dev)
 
 ## 🎯 Overview
 

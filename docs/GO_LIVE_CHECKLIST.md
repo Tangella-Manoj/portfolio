@@ -121,7 +121,7 @@ Edit `index.html`:
 ```html
 <meta property="og:url" content="https://YOUR_DOMAIN.com/" />
 ```
-- [ ] Update all `https://tangellamanoj.dev/` references
+- [ ] Update all `https://manoj-tangella.pages.dev/` references
 - [ ] Or leave as-is and update after deploy
 
 ### 14. Browser Testing

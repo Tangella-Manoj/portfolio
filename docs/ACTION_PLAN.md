@@ -553,14 +553,14 @@ export function Spinner() {
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://tangellamanoj.dev/" />
+  <meta property="og:url" content="https://manoj-tangella.pages.dev/" />
   <meta property="og:title" content="Tangella Manoj - Backend Software Engineer" />
   <meta property="og:description" content="Backend engineer specializing in distributed systems, microservices, and fintech solutions." />
   <meta property="og:image" content="/og-image.png" />
   
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:url" content="https://tangellamanoj.dev/" />
+  <meta property="twitter:url" content="https://manoj-tangella.pages.dev/" />
   <meta property="twitter:title" content="Tangella Manoj - Backend Software Engineer" />
   <meta property="twitter:description" content="Backend engineer specializing in distributed systems, microservices, and fintech solutions." />
   <meta property="twitter:image" content="/og-image.png" />
@@ -569,7 +569,7 @@ export function Spinner() {
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   
   <!-- Canonical URL -->
-  <link rel="canonical" href="https://tangellamanoj.dev/" />
+  <link rel="canonical" href="https://manoj-tangella.pages.dev/" />
 </head>
 <body>
   <div id="root"></div>
@@ -584,7 +584,7 @@ export function Spinner() {
 User-agent: *
 Allow: /
 
-Sitemap: https://tangellamanoj.dev/sitemap.xml
+Sitemap: https://manoj-tangella.pages.dev/sitemap.xml
 ```
 
 #### Step 7.3: Create sitemap.xml
@@ -593,20 +593,20 @@ Sitemap: https://tangellamanoj.dev/sitemap.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://tangellamanoj.dev/</loc>
+    <loc>https://manoj-tangella.pages.dev/</loc>
     <lastmod>2026-06-04</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://tangellamanoj.dev/#about</loc>
+    <loc>https://manoj-tangella.pages.dev/#about</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tangellamanoj.dev/#projects</loc>
+    <loc>https://manoj-tangella.pages.dev/#projects</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://tangellamanoj.dev/#contact</loc>
+    <loc>https://manoj-tangella.pages.dev/#contact</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
