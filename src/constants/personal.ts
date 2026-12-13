@@ -1,4 +1,4 @@
-import { SocialLink, Stat } from '../types/portfolio';
+import { SocialLink } from '../types/portfolio';
 
 export const personalInfo = {
   name: 'Manoj Tangella',
@@ -8,7 +8,7 @@ export const personalInfo = {
   tagline: 'Backend Software Engineer building distributed systems, high-throughput microservices, and transactional architectures with Java, Spring Boot, Apache Kafka, RabbitMQ, and MySQL.',
   email: 'tangellamanoj9@gmail.com',
   location: 'Hyderabad, India',
-  resumeUrl: 'https://drive.google.com/file/d/1xLNJiNBKq0__3vIZJcpFMxtPqyBc_Z1r/view?usp=drive_link',
+  resumeUrl: '/Manoj_Tangella_Resume.pdf',
 
   education: {
     degree: 'B.Tech CSE',
@@ -50,11 +50,4 @@ export const personalInfo = {
       icon: 'mail',
     },
   ] as SocialLink[],
-
-  stats: [
-    { value: 50, suffix: 'ms', label: 'p99 Commit Latency' },
-    { value: 16, suffix: 'x', label: 'Batch Speedup' },
-    { value: 300, suffix: '+', label: 'LeetCode Solved' },
-    { value: 1, suffix: '+ Yrs', label: 'Production Systems' },
-  ] as Stat[],
 };

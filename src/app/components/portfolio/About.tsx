@@ -19,7 +19,7 @@ export function About() {
     {
       icon: Database,
       title: 'Database Optimization',
-      description: 'Profiling MySQL InnoDB queries, tuning composite indexes, and managing HikariCP connection pools to ensure sub-50ms p99 latencies under heavy production load.',
+      description: 'Profiling MySQL InnoDB queries, tuning composite indexes, and managing HikariCP connection pools under heavy production load.',
       badgeColor: 'purple',
     },
     {
@@ -46,7 +46,7 @@ export function About() {
               I am a Software Engineer at <strong className="text-slate-900 font-semibold">Ezfinanz</strong> with hands-on experience designing, scaling, and maintaining core backend microservices for financial operations. My daily work revolves around <strong className="text-slate-900 font-semibold">Java, Spring Boot, MySQL, RabbitMQ, and Apache Kafka</strong>.
             </p>
             <p>
-              I believe great backend engineering is about predictability and defense in depth. Whether it's slashing batch processing times by 16x through concurrent worker pools or preventing duplicate balance deductions using distributed locks, I prioritize clean architectural boundaries, comprehensive audit trails, and deterministic failure recovery over quick hacks.
+              I believe great backend engineering is about predictability and defense in depth. Whether it's slashing batch processing times by 32x through concurrent worker pools or preventing duplicate balance deductions using distributed locks, I prioritize clean architectural boundaries, comprehensive audit trails, and deterministic failure recovery over quick hacks.
             </p>
           </div>
 
@@ -84,7 +84,7 @@ export function About() {
                   LeetCode Algorithmic Focus
                 </div>
                 <div className="text-[13px] text-slate-600">
-                  <span className="font-semibold text-slate-800">{personalInfo.leetcode.solved}+ Problems Solved</span> · Rating {personalInfo.leetcode.rating}
+                  <span className="font-semibold text-slate-800">300+ Problems Solved</span> · Rating {personalInfo.leetcode.rating}
                 </div>
                 <div className="text-[12px] text-slate-500 pt-0.5">
                   Data structures, graph algorithms, dynamic programming & concurrency

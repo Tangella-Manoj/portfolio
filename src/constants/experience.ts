@@ -12,7 +12,7 @@ export const experiences: Experience[] = [
     endDate: 'Present',
     bullets: [
       'Design and operate core backend microservices handling high-throughput transactional traffic, event-driven workflows, and partner integrations using Java, Spring Boot, RabbitMQ, and MySQL.',
-      'Architect asynchronous message processing pipelines with dead-letter retry queues, distributed locking, and fallback write paths to maintain high availability under traffic surges.',
+      'Design and build asynchronous message processing pipelines with dead-letter retry queues, distributed locking, and fallback write paths to maintain high availability under traffic surges.',
       'Partner with cross-functional engineering teams to build scalable REST APIs, automated audit logging, and zero-downtime deployment pipelines.',
     ],
     tags: ['Java', 'Spring Boot', 'Microservices', 'RabbitMQ', 'MySQL', 'Distributed Systems', 'REST APIs'],
@@ -29,7 +29,7 @@ export const experiences: Experience[] = [
     bullets: [
       'Engineered backend services for asynchronous transaction processing, automated verification pipelines, and third-party partner integrations.',
       'Redesigned the transaction execution pipeline using distributed Redis locks and multi-level approvals, eliminating race conditions and slashing commit latency by 90% (500ms → 50ms).',
-      'Refactored the core calculation batch engine from a single-threaded bottleneck into chunked parallel worker pools, cutting execution time by 16x (8 hours down to 30 minutes) on existing infrastructure.',
+      'Refactored the core calculation batch engine from a single-threaded bottleneck into chunked parallel worker pools, cutting execution time by 32x (8 hours down to 15 minutes) on existing infrastructure.',
       'Integrated RabbitMQ for asynchronous event streaming across lifecycle stages, implementing automatic connection recovery, failure isolation, and exponential backoff retry policies.',
       'Diagnosed and resolved 8+ high-priority production incidents, resolving database connection pool starvation, transaction isolation deadlocks, and third-party webhook dropouts.',
     ],

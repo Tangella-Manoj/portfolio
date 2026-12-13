@@ -18,7 +18,7 @@ export function Contact() {
         <SectionHeader
           kicker="Connect"
           title="Get in Touch"
-          description="Whether you have an opportunity, a technical question about distributed systems, or just want to connect—my inbox is open."
+          description="Whether you have a technical question about distributed systems or just want to connect—my inbox is open."
         />
 
         <div className="pro-card p-5 sm:p-8 space-y-6 bg-white">

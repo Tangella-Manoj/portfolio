@@ -15,16 +15,16 @@ export function Hero() {
   const metrics = [
     {
       value: '50ms',
-      label: 'p99 Commit Latency',
+      label: 'Commit Latency',
       note: '90% drop from 500ms via distributed locking',
       borderTop: 'border-t-blue-500',
       badge: 'Latency',
       badgeClass: 'bg-blue-50 text-blue-700 border-blue-200/70',
     },
     {
-      value: '16x',
+      value: '32x',
       label: 'Batch Runtime Speedup',
-      note: '8 hours reduced to 30 mins using worker pools',
+      note: '8 hours reduced to 15 minutes using worker pools',
       borderTop: 'border-t-emerald-500',
       badge: 'Throughput',
       badgeClass: 'bg-emerald-50 text-emerald-700 border-emerald-200/70',
@@ -32,7 +32,7 @@ export function Hero() {
     {
       value: '300+',
       label: 'LeetCode Solved',
-      note: `Contest rating ${personalInfo.leetcode.rating} · 324 problems across DSA`,
+      note: `Contest rating ${personalInfo.leetcode.rating} · 300+ problems across DSA`,
       borderTop: 'border-t-amber-500',
       badge: 'Algorithms',
       badgeClass: 'bg-amber-50 text-amber-700 border-amber-200/70',
@@ -58,14 +58,6 @@ export function Hero() {
         >
           {/* Main Hero Narrative */}
           <div className="max-w-3xl space-y-6">
-            {/* Top row: Status Badge */}
-            <div className="flex items-center">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[12px] font-medium bg-emerald-50 text-emerald-700 border border-emerald-200/80 shadow-xs">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse shrink-0" />
-                <span>Available for opportunities</span>
-              </span>
-            </div>
-
             {/* Title & Headline */}
             <div className="space-y-2">
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-[1.1]">
