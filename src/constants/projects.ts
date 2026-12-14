@@ -62,7 +62,7 @@ export const projectsList: ProjectItem[] = [
       { label: 'Engine', value: 'Maven Module Scan' },
       { label: 'Design', value: 'Clean Arch / DDD' },
       { label: 'Analysis', value: 'Cycle Detection' },
-      { label: 'Test Suite', value: '300/300 Passed' },
+      { label: 'Test Suite', value: 'Automated' },
     ],
     tags: ['Java', 'Clean Architecture', 'Domain-Driven Design', 'Maven Module Scanning', 'Dependency Analysis', 'CLI'],
     githubUrl: 'https://github.com/Tangella-Manoj/forge-ai',
