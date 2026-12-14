@@ -36,13 +36,12 @@ export const projectsList: ProjectItem[] = [
     badge: 'Backend Architecture · Vector Search',
     description: 'Contextual intelligence platform and browser extension that ingests web documentation, parses DOM content, and resurfaces technical context via vector search.',
     highlights: [
-      'Engineered 33 REST endpoints across Spring Boot with automated Newman CI/CD test validation (54/54 passed assertions).',
+      'Engineered 33 REST endpoints across Spring Boot with automated Newman API tests.',
       'Developed a Chrome extension using background service workers for non-blocking asynchronous DOM capture and payload compression.',
       'Integrated vector similarity search to retrieve relevant engineering references based on conceptual semantics rather than keyword queries.',
     ],
     metrics: [
       { label: 'REST APIs', value: '33 Endpoints' },
-      { label: 'CI/CD Tests', value: '54/54 Passed' },
       { label: 'Live Hosted', value: 'memoryvault.stacknode.dev' },
     ],
     tags: ['Java', 'Spring Boot', 'REST APIs', 'Chrome Extension', 'Vector Search', 'Docker', 'CI/CD', 'MySQL'],
